@@ -16,6 +16,10 @@ Built by **Sourav Nayak**.
 - Offer acceptance.
 - Fictional UPI handle and simulated disbursement.
 - Repayment dashboard with a sample schedule and simulated EMI payments.
+- Loan history timeline and downloadable HTML demo receipt.
+- FAQ section covering KYC, EMI, processing fee and demo safety.
+- Light/dark theme toggle and English/Hindi preview toggle.
+- Mobile-friendly journey navigation and animated eligibility/UPI states.
 - Reset button and browser-local demo state.
 
 ## Run locally
