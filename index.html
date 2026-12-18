@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0a2342" />
+    <meta name="description" content="RentBridge is a simulated rental security deposit loan journey for young professionals." />
+    <title>RentBridge | Rental deposit, made manageable</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="site-shell" id="app">
+      <header class="topbar">
+        <a class="brand" href="#top" data-action="home" aria-label="RentBridge home">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 32 32" role="img"><path d="M7 14.5 16 7l9 7.5v10.2a1.8 1.8 0 0 1-1.8 1.8H8.8A1.8 1.8 0 0 1 7 24.7V14.5Z" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/><path d="M13 26.5v-7h6v7M4.8 14.7 16 5.5l11.2 9.2" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </span>
+          <span>Rent<span class="brand-accent">Bridge</span></span>
+        </a>
+        <div class="topbar-actions">
+          <span class="demo-pill"><span class="status-dot"></span> Demo mode</span>
+          <button class="button button-ghost button-small" type="button" data-action="reset">Reset</button>
+        </div>
+      </header>
+
+      <main id="main-content"></main>
+
+      <footer class="site-footer">
+        <div><strong>RentBridge</strong><span> · Student prototype by Sourav Nayak</span></div>
+        <div>Illustrative only · No real personal data, credit checks or payments</div>
+      </footer>
+    </div>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <script src="app.js"></script>
+  </body>
+</html>
